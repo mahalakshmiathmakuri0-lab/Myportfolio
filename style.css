@@ -1,8 +1,14 @@
 
-/* ===== GOOGLE FONT ===== */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
 
-/* ===== BASIC SETTINGS ===== */
+:root {
+    --purple: #7652d5;
+    --pink: #ed78ae;
+    --blue: #6495ed;
+    --dark: #292344;
+    --light: #faf8ff;
+}
+
 * {
     margin: 0;
     padding: 0;
